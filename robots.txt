@@ -32,3 +32,4 @@ Allow: /
 Sitemap: https://odongho132.github.io/sitemap.xml
 Sitemap: https://odongho132.github.io/aeo-checker/sitemap.xml
 Sitemap: https://odongho132.github.io/rental-true-cost/sitemap.xml
+Sitemap: https://odongho132.github.io/creator-tax-hub/sitemap.xml
