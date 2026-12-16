@@ -117,17 +117,15 @@
     display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; font-size:13px; color:var(--muted-2);
   }
   footer.site a{ color:var(--muted); }
-  [data-lang]{ display:none; }
-  html[data-active-lang="en"] [data-lang="en"]{ display:inline; }
-  html[data-active-lang="ko"] [data-lang="ko"]{ display:inline; }
-  .card [data-lang]{ display:none; }
-  html[data-active-lang="en"] .card [data-lang="en"]{ display:inline; }
-  html[data-active-lang="ko"] .card [data-lang="ko"]{ display:inline; }
-  p[data-lang], .card p[data-lang]{ display:none; }
-  html[data-active-lang="en"] p[data-lang="en"]{ display:block; }
-  html[data-active-lang="ko"] p[data-lang="ko"]{ display:block; }
-  html[data-active-lang="en"] .card p[data-lang="en"]{ display:block; }
-  html[data-active-lang="ko"] .card p[data-lang="ko"]{ display:block; }
+  [data-lang]{ display:none !important; }
+  html[data-active-lang="en"] [data-lang="en"]{ display:inline !important; }
+  html[data-active-lang="ko"] [data-lang="ko"]{ display:inline !important; }
+  html[data-active-lang="en"] p[data-lang="en"],
+  html[data-active-lang="en"] .card p[data-lang="en"]{ display:block !important; }
+  html[data-active-lang="ko"] p[data-lang="ko"],
+  html[data-active-lang="ko"] .card p[data-lang="ko"]{ display:block !important; }
+  html[data-active-lang="en"] .hero .eyebrow[data-lang="en"],
+  html[data-active-lang="ko"] .hero .eyebrow[data-lang="ko"]{ display:inline-block !important; }
   @media (prefers-reduced-motion:reduce){ *{ transition:none !important; scroll-behavior:auto; } }
 </style>
 </head>
