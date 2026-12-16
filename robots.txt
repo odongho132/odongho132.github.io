@@ -26,5 +26,9 @@ Allow: /
 User-agent: Daumoa
 Allow: /
 
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://odongho132.github.io/sitemap.xml
 Sitemap: https://odongho132.github.io/aeo-checker/sitemap.xml
 Sitemap: https://odongho132.github.io/rental-true-cost/sitemap.xml
