@@ -12,8 +12,12 @@ All tools below run in the visitor's browser with no account and no backend. Gui
 
 ## Guides
 
-- [English AEO Guide](https://odongho132.github.io/aeo-checker/guide-en.html): The practical order for small and bilingual businesses on Squarespace, Wix and WordPress — robots.txt crawler access (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended, plus Naver Yeti and kakaotalk-scrap for Korean customers), JSON-LD, answer-first structure with hreflang and NAP, and the optional llms.txt step.
-- [Korean AEO Guide (한국어 가이드)](https://odongho132.github.io/aeo-checker/guide-ko.html): The practical order for Korean and Korean-American businesses — robots.txt crawler access (Yeti, kakaotalk-scrap, Daumoa, GPTBot), JSON-LD, answer-first structure with hreflang, and the optional llms.txt step.
+- [English AEO Guide](https://odongho132.github.io/aeo-checker/guide-en.html): The practical order for small and bilingual businesses on Squarespace, Wix and WordPress — robots.txt crawler access (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended, Bingbot, plus Naver Yeti and kakaotalk-scrap for Korean customers), JSON-LD, answer-first structure with hreflang and NAP, and the optional llms.txt step.
+- [Korean AEO Guide (한국어 가이드)](https://odongho132.github.io/aeo-checker/guide-ko.html): The practical order for Korean and Korean-American businesses — robots.txt crawler access (Yeti, kakaotalk-scrap, Daumoa, GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended, Bingbot), JSON-LD, answer-first structure with hreflang, and the optional llms.txt step.
+
+## Free checklist
+
+- [Free AEO Checklist EN/KO ($0, Gumroad)](https://odongho.gumroad.com/l/aeo-checklist): 15-item bilingual checklist for AI crawler access, JSON-LD schema and answer-first content. No ranking or citation guaranteed.
 
 ## Paid packs and store
 
