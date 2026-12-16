@@ -1,0 +1,30 @@
+# Dongho Digital — https://odongho132.github.io/
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: kakaotalk-scrap
+Allow: /
+
+User-agent: Daumoa
+Allow: /
+
+Sitemap: https://odongho132.github.io/aeo-checker/sitemap.xml
+Sitemap: https://odongho132.github.io/rental-true-cost/sitemap.xml

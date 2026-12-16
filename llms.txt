@@ -1,0 +1,26 @@
+# Dongho Digital
+
+> Independent digital tools and bilingual (English/Korean) AI-search readiness packs built in Newport Beach, California. Free browser-based tools and practical guides for small and bilingual businesses.
+
+All tools below run in the visitor's browser with no account and no backend. Guides are free to read; paid packs are hosted on Gumroad and Payhip.
+
+## Tools
+
+- [AEO Readiness Checker](https://odongho132.github.io/aeo-checker/): Free bilingual (EN/KO) tool that scores a website 0-100 for AI answer engines — AI crawler access, llms.txt, JSON-LD schema and answer-first content — and generates the fixes.
+- [Rental True Cost Calculator](https://odongho132.github.io/rental-true-cost/): Free 5-language calculator that estimates the real total cost of a US rental car — airport concession fee recovery, customer facility charge, sales tax, insurance, young-driver fee and tolls.
+
+## Guides
+
+- [English AEO Guide](https://odongho132.github.io/aeo-checker/guide-en.html): The practical order for small and bilingual businesses on Squarespace, Wix and WordPress — robots.txt crawler access (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended, plus Naver Yeti and kakaotalk-scrap for Korean customers), JSON-LD, answer-first structure with hreflang and NAP, and the optional llms.txt step.
+- [Korean AEO Guide (한국어 가이드)](https://odongho132.github.io/aeo-checker/guide-ko.html): The practical order for Korean and Korean-American businesses — robots.txt crawler access (Yeti, kakaotalk-scrap, Daumoa, GPTBot), JSON-LD, answer-first structure with hreflang, and the optional llms.txt step.
+
+## Paid packs and store
+
+- [AEO Fix Pack ($29, Gumroad)](https://odongho.gumroad.com/l/aeo-fix-pack): Bilingual llms.txt and JSON-LD templates, an intake guide, and a human AI-search audit with custom files delivered within 48 hours.
+- [TipShift Pro ($14, Gumroad)](https://odongho.gumroad.com/l/tipshift-pro): Offline tip-out, team pool and real hourly wage tracker for tipped workers, with a Google Sheets team sync sheet.
+- [Dongho Digital store on Payhip](https://payhip.com/odongho): Official store listing for the AEO Fix Pack and TipShift Pro.
+
+## Optional
+
+- [robots.txt](https://odongho132.github.io/robots.txt): AI crawler rules for this site.
+- [Landing page](https://odongho132.github.io/): Index of all Dongho Digital tools, guides and packs.
