@@ -1,8 +1,9 @@
 {
   "name": "Dongho Digital",
   "short_name": "Dongho Digital",
-  "description": "Free browser-based tools and bilingual (EN/KO) guides for AI search readiness, 2026 freelancer taxes and rental-car true costs.",
+  "description": "Dongho Digital's bilingual (EN/KO) tools: AEO Readiness Checker, Creator Tax Hub, Rental True Cost calculator and TipShift Pro — free browser tools, a paid tip tracker, and guides for AI search readiness and 2026 freelancer taxes.",
   "lang": "en",
+  "dir": "ltr",
   "start_url": "https://odongho132.github.io/",
   "scope": "https://odongho132.github.io/",
   "display": "browser",
