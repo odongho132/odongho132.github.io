@@ -1,0 +1,31 @@
+{
+  "name": "Dongho Digital",
+  "short_name": "Dongho Digital",
+  "description": "Free browser-based tools and bilingual (EN/KO) guides for AI search readiness, 2026 freelancer taxes and rental-car true costs.",
+  "lang": "en",
+  "start_url": "https://odongho132.github.io/",
+  "scope": "https://odongho132.github.io/",
+  "display": "browser",
+  "background_color": "#090c12",
+  "theme_color": "#0a0d13",
+  "icons": [
+    {
+      "src": "https://odongho132.github.io/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://odongho132.github.io/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://odongho132.github.io/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
