@@ -151,6 +151,7 @@
     display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; font-size:13px; color:var(--muted-2);
   }
   footer.site a{ color:var(--muted); }
+  footer.site .privacy{ flex:1 0 100%; margin:4px 0 0; font-size:12.5px; }
   [data-lang]{ display:none !important; }
   html[data-active-lang="en"] [data-lang="en"]{ display:inline !important; }
   html[data-active-lang="ko"] [data-lang="ko"]{ display:inline !important; }
@@ -254,13 +255,17 @@
     <section aria-labelledby="packs-h">
       <h2 id="packs-h"><span data-lang="en">Paid packs &amp; store</span><span data-lang="ko">유료 팩·스토어</span></h2>
       <div class="grid">
-        <a class="card price" href="https://odongho.gumroad.com/l/aeo-fix-pack">
-          <span class="tag">$29 · Gumroad</span>
-          <h3>AEO Fix Pack</h3>
+        <div class="card price">
+          <span class="tag">$29 · Gumroad / Payhip</span>
+          <h3><a href="https://odongho.gumroad.com/l/aeo-fix-pack" target="_blank" rel="noopener noreferrer">AEO Fix Pack</a></h3>
           <p data-lang="en">Bilingual llms.txt and JSON-LD templates, an intake guide, and a human AI-search audit with custom files delivered within 48 hours of your intake reply.</p>
           <p data-lang="ko">영·한 llms.txt·JSON-LD 템플릿과 인테이크 안내서, 그리고 인테이크 회신 후 48시간 안에 맞춤 파일을 보내드리는 사람 감사.</p>
-          <span class="url">odongho.gumroad.com/l/aeo-fix-pack</span>
-        </a>
+          <span class="url">odongho.gumroad.com/l/aeo-fix-pack · payhip.com/b/ketGv</span>
+          <div class="links">
+            <a href="https://odongho.gumroad.com/l/aeo-fix-pack">Gumroad — $29</a>
+            <a href="https://payhip.com/b/ketGv">Payhip — $29</a>
+          </div>
+        </div>
         <div class="card price">
           <span class="tag">$14 · Gumroad / Payhip</span>
           <h3><a href="https://odongho.gumroad.com/l/tipshift-pro" target="_blank" rel="noopener noreferrer">TipShift Pro</a></h3>
@@ -290,6 +295,13 @@
           <p data-lang="ko">AEO Fix Pack, TipShift Pro, 2026 프리랜서 세무 팩을 판매하는 Dongho Digital 공식 Payhip 스토어.</p>
           <span class="url">payhip.com/odongho</span>
         </a>
+        <a class="card price" href="https://odongho.gumroad.com">
+          <span class="tag">Store · Gumroad</span>
+          <h3>Dongho Digital on Gumroad</h3>
+          <p data-lang="en">The official Dongho Digital store on Gumroad — AEO Fix Pack, TipShift Pro and the 2026 Freelancer Tax Set-Aside Pack.</p>
+          <p data-lang="ko">AEO Fix Pack, TipShift Pro, 2026 프리랜서 세무 팩을 판매하는 Dongho Digital 공식 Gumroad 스토어.</p>
+          <span class="url">odongho.gumroad.com</span>
+        </a>
       </div>
     </section>
   </main>
@@ -301,6 +313,7 @@
       <a href="https://odongho132.github.io/llms.txt">llms.txt</a> ·
       <a href="https://odongho132.github.io/aeo-checker/sitemap.xml">sitemap</a>
     </span>
+    <p class="privacy">Privacy: tools run in your browser and inputs are never uploaded. Anonymous page views and clicks are counted with cookieless analytics (Umami). / 개인정보: 도구는 브라우저에서 실행되고 입력은 업로드되지 않습니다. 쿠키 없는 분석 도구(Umami)로 익명 방문·클릭만 집계합니다.</p>
   </footer>
 </div>
 <script>
