@@ -1,11 +1,12 @@
 # Dongho Digital
 
-> Independent digital tools and bilingual (English/Korean) guides for AI search readiness, freelancer taxes, rental-car true costs and tipped work, built in Newport Beach, California. Free tools run in the visitor's browser; optional paid packs are on Gumroad and Payhip.
+> Independent digital tools and bilingual (English/Korean) guides for AI search readiness, freelancer taxes, rental-car true costs, California apostille prechecks for Korea and tipped work, built in Newport Beach, California. Free tools run in the visitor's browser; optional paid packs are on Gumroad and Payhip.
 
-All tools below run in the visitor's browser with no account and no backend. Guides are free to read; paid packs are hosted on Gumroad and Payhip. Anonymous, cookieless page views and button clicks on the landing page, AEO checker and guides are counted with Umami; the rental calculator collects no analytics.
+All tools below run in the visitor's browser with no account and no backend. Guides are free to read; paid packs are hosted on Gumroad and Payhip. Anonymous, cookieless page views and button clicks on the landing page, AEO checker and guides are counted with Umami; the rental calculator and the apostille precheck collect no analytics.
 
 ## Tools
 
+- [Document Desk — California Apostille Precheck for Korean Submission (KO/EN)](https://odongho132.github.io/ca-apostille-precheck/): Free precheck of California documents headed for submission in Korea. Precheck only — not a government agency, no payment or original documents accepted yet, and the $69 figure discussed is not a total (California Secretary of State fee and postage are separate).
 - [AEO Readiness Checker](https://odongho132.github.io/aeo-checker/): Free bilingual (EN/KO) tool that scores a website 0-100 for AI answer engines — AI crawler access, llms.txt, JSON-LD schema and answer-first content — and generates the fixes.
 - [Rental True Cost Calculator](https://odongho132.github.io/rental-true-cost/): Free 5-language calculator that estimates the real total cost of a US rental car — airport concession fee recovery, customer facility charge, sales tax, insurance, young-driver fee and tolls.
 - [Creator Tax Hub — 1099 Tax Set-Aside Calculator 2026 (EN/KO)](https://odongho132.github.io/creator-tax-hub/): Free browser-only 2026 estimator for US freelancers, California LLC owners and international creators — self-employment tax (92.35% × 15.3%, Social Security wage base $184,500), federal and California income tax, California LLC $800 annual tax, W-8BEN boundary notes, and quarterly 1040-ES / FTB 540-ES dates including the California 30% / 40% / 0% / 30% split (June 40%, September 0%). Optional inputs can include W-2 Social Security wages (Box 3), federal income tax already withheld, and the 2026 Child Tax Credit / Credit for Other Dependents; California withholding and California dependent exemption credits are not included. Not tax advice; nothing uploaded.
