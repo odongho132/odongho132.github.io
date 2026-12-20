@@ -256,12 +256,13 @@
       <h2 id="checklist-h"><span data-lang="en">Free checklist</span><span data-lang="ko">무료 체크리스트</span></h2>
       <div class="grid">
         <div class="card">
-          <span class="tag">$0 · Gumroad</span>
-          <h3><a href="https://odongho.gumroad.com/l/aeo-checklist?utm_source=root_site&amp;utm_medium=home" target="_blank" rel="noopener noreferrer">AEO Readiness Checklist (EN/KO)</a></h3>
-          <p data-lang="en">AI search readiness checklist — 15 items covering AI crawler access, JSON-LD schema and answer-first content. No ranking or citation promises.</p>
-          <p data-lang="ko">AI 검색 대비 체크리스트 — AI 크롤러 접근, JSON-LD 스키마, 답변 우선 콘텐츠 15항목. 노출·인용 보장 없음.</p>
-          <span class="url">https://odongho.gumroad.com/l/aeo-checklist</span>
+          <span class="tag">$0 · Instant HTML · Gumroad</span>
+          <h3><a href="https://odongho132.github.io/aeo-checker/lead-magnet/AEO-Free-Checklist-EN-KO.html?utm_source=root_site&amp;utm_medium=home_direct" target="_blank" rel="noopener noreferrer">AEO Readiness Checklist (EN/KO)</a></h3>
+          <p data-lang="en">AI search readiness checklist — 15 items covering AI crawler access, JSON-LD schema and answer-first content. Opens instantly in your browser — no signup, no checkout. No ranking or citation promises.</p>
+          <p data-lang="ko">AI 검색 대비 체크리스트 — AI 크롤러 접근, JSON-LD 스키마, 답변 우선 콘텐츠 15항목. 가입·결제 없이 브라우저에서 바로 열립니다. 노출·인용 보장 없음.</p>
+          <span class="url">https://odongho132.github.io/aeo-checker/lead-magnet/AEO-Free-Checklist-EN-KO.html</span>
           <div class="links">
+            <a href="https://odongho132.github.io/aeo-checker/lead-magnet/AEO-Free-Checklist-EN-KO.html?utm_source=root_site&amp;utm_medium=home_direct" target="_blank" rel="noopener noreferrer">Open the checklist now (HTML — no signup)</a>
             <a href="https://odongho.gumroad.com/l/aeo-checklist?utm_source=root_site&amp;utm_medium=home" target="_blank" rel="noopener noreferrer">Get free checklist (Gumroad — $0)</a>
           </div>
         </div>
@@ -344,6 +345,9 @@
     var href = a.getAttribute('href') || '';
     if (href.indexOf('odongho.gumroad.com/l/aeo-checklist') !== -1) {
       track('checklist_click', { location: 'root' });
+    }
+    if (href.indexOf('lead-magnet/AEO-Free-Checklist') !== -1) {
+      track('checklist_click', { location: 'root_direct' });
     }
   });
   function setLang(lang){

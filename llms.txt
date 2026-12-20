@@ -18,7 +18,7 @@ All tools below run in the visitor's browser with no account and no backend. Gui
 
 ## Free checklist
 
-- [Free AEO Checklist EN/KO ($0, Gumroad)](https://odongho.gumroad.com/l/aeo-checklist): 15-item bilingual checklist for AI crawler access, JSON-LD schema and answer-first content. No ranking or citation guaranteed.
+- [Free AEO Checklist EN/KO ($0, instant HTML)](https://odongho132.github.io/aeo-checker/lead-magnet/AEO-Free-Checklist-EN-KO.html): 15-item bilingual checklist for AI crawler access, JSON-LD schema and answer-first content — opens in the browser, no signup or checkout. No ranking or citation guaranteed. Also on Gumroad at $0: https://odongho.gumroad.com/l/aeo-checklist
 
 ## Paid packs and store
 
