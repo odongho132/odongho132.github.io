@@ -37,3 +37,7 @@ All tools below run in the visitor's browser with no account and no backend. Gui
 - [robots.txt](https://odongho132.github.io/robots.txt): AI crawler rules for this site.
 - [Landing page](https://odongho132.github.io/): Index of all Dongho Digital tools, guides and packs.
 - [AEO checker privacy policy](https://odongho132.github.io/aeo-checker/privacy.html): What the tools store (nothing) and the cookieless analytics notice.
+- [AEO Checker llms.txt](https://odongho132.github.io/aeo-checker/llms.txt): llms.txt for the AEO Readiness Checker, guides, sample reports and checklist.
+- [Rental True Cost llms.txt](https://odongho132.github.io/rental-true-cost/llms.txt): llms.txt for the rental-car true-cost calculator.
+- [Creator Tax Hub llms.txt](https://odongho132.github.io/creator-tax-hub/llms.txt): llms.txt for the 1099 tax set-aside calculator and bundle.
+- [Document Desk llms.txt](https://odongho132.github.io/ca-apostille-precheck/llms.txt): llms.txt for the California apostille precheck (precheck only — payment and original documents are not accepted yet).

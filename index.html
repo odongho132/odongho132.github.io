@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Dongho Digital — Free Bilingual Tools &amp; Packs (EN/KO)</title>
-<meta name="description" content="Free browser-based tools and bilingual (English/Korean) guides for AI search readiness, 2026 freelancer taxes, rental-car true costs, California apostille prechecks and tipped work — no account, no upload. Optional paid packs on Gumroad and Payhip." />
+<meta name="description" content="Free AEO checker, tip-pool calculator, freelancer tax hub and California apostille pre-check by Dongho Digital — free tools need no signup." />
 <link rel="canonical" href="https://odongho132.github.io/" />
 <link rel="alternate" hreflang="en" href="https://odongho132.github.io/" />
 <link rel="alternate" hreflang="ko" href="https://odongho132.github.io/?lang=ko" />
@@ -76,7 +76,14 @@
       "name": "TipShift Pro",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Any modern web browser",
-      "url": "https://odongho.gumroad.com/l/tipshift-pro"
+      "url": "https://odongho.gumroad.com/l/tipshift-pro",
+      "offers": {
+        "@type": "Offer",
+        "price": "9.99",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://odongho.gumroad.com/l/tipshift-pro"
+      }
     }
   ]
 }
@@ -206,6 +213,11 @@
   .ko-section .qa{ margin:0 0 10px; }
   .ko-section .qa strong{ color:var(--text); font-weight:650; }
   .ko-section .ko-links{ display:flex; flex-wrap:wrap; gap:8px 18px; margin-top:12px; font-size:14px; font-weight:600; }
+  .hero p.hero-cta{ margin:18px 0 0; }
+  html[data-active-lang="en"] .hero-cta a.hero-btn[data-lang="en"]{ display:inline-block !important; background:var(--accent); color:var(--accent-ink); font-weight:700; font-size:15px; text-decoration:none; border-radius:999px; padding:10px 18px; }
+  .hero-cta a.hero-alt{ font-size:14px; font-weight:600; text-decoration:none; }
+  .hero p.hero-cta-note{ margin:8px 0 0; font-size:13px; color:var(--muted-2); }
+  .section-answer{ margin:-6px 0 14px; font-size:14px; color:var(--muted); }
   @media (prefers-reduced-motion:reduce){ *{ transition:none !important; scroll-behavior:auto; } }
 </style>
 <script type="application/ld+json">
@@ -266,26 +278,31 @@
       </h1>
       <p data-lang="en">Dongho Digital builds free, browser-based tools and bilingual (English/Korean) guides covering AI search readiness, freelancer taxes, rental-car costs, California apostille prechecks and tipped work for small and bilingual businesses. No account, no upload — everything runs in your browser.</p>
       <p data-lang="ko">Dongho Digital은 AI 검색 대비, 프리랜서 세금, 렌터카 비용, 캘리포니아 아포스티유 사전검토, 팁 업무를 다루는 무료 브라우저 도구와 영·한 가이드를 소규모·이중언어 사업자를 위해 만듭니다. 계정도, 업로드도 필요 없습니다 — 모든 계산은 브라우저 안에서 실행됩니다.</p>
+      <p class="hero-cta">
+        <a class="hero-btn" data-lang="en" href="https://odongho132.github.io/aeo-checker/?utm_source=root_site&amp;utm_medium=hero&amp;utm_campaign=root_hero_aeo">Run the free AEO check — 23 checks, no signup →</a>
+        <a class="hero-alt" data-lang="ko" lang="ko" href="https://odongho132.github.io/aeo-checker/?lang=ko&amp;utm_source=root_site&amp;utm_medium=hero&amp;utm_campaign=root_hero_aeo_ko">무료 AEO 진단 바로 하기 — 23개 항목, 가입 없음 →</a>
+      </p>
+      <p class="hero-cta-note"><span data-lang="en">Free in your browser · No account, no upload</span><span data-lang="ko">무료 · 브라우저에서 실행 · 계정·업로드 없음</span></p>
     </div>
 
     <section aria-labelledby="tools-h">
       <h2 id="tools-h"><span data-lang="en">Tools</span><span data-lang="ko">도구</span></h2>
       <div class="grid">
-        <a class="card" href="https://odongho132.github.io/aeo-checker/">
+        <a class="card" href="https://odongho132.github.io/aeo-checker/?utm_source=root_site&amp;utm_medium=tool_card&amp;utm_campaign=aeo">
           <span class="tag">Free · EN / KO</span>
           <h3>AEO Readiness Checker</h3>
           <p data-lang="en">Score any website 0–100 for AI answer engines — AI crawler access, llms.txt, JSON-LD schema and answer-first content — and get a prioritized fix list.</p>
           <p data-lang="ko">웹사이트의 AI 검색 대비도를 0–100점으로 진단합니다 — AI 크롤러 접근, llms.txt, JSON-LD 스키마, 답변 우선 콘텐츠를 점검하고 우선순위 수정안을 제시합니다.</p>
           <span class="url">odongho132.github.io/aeo-checker/</span>
         </a>
-        <a class="card" href="https://odongho132.github.io/rental-true-cost/">
+        <a class="card" href="https://odongho132.github.io/rental-true-cost/?utm_source=root_site&amp;utm_medium=tool_card&amp;utm_campaign=rental">
           <span class="tag">Free · 5 languages</span>
           <h3>Rental True Cost Calculator</h3>
           <p data-lang="en">Estimate what a US rental car really costs at the counter — airport concession fee recovery, facility charge, sales tax, insurance, young-driver fee and tolls.</p>
           <p data-lang="ko">미국 렌터카 카운터에서 실제로 낼 총액을 계산합니다 — 공항 양보회수비, 고객시설이용료, 판매세, 보험, 영 드라이버 요금, 통행료까지.</p>
           <span class="url">odongho132.github.io/rental-true-cost/</span>
         </a>
-        <a class="card" href="https://odongho132.github.io/creator-tax-hub/">
+        <a class="card" href="https://odongho132.github.io/creator-tax-hub/?utm_source=root_site&amp;utm_medium=tool_card&amp;utm_campaign=tax">
           <span class="tag">Free · EN / KO</span>
           <h3>Creator Tax Hub — 1099 Tax Set-Aside Calculator 2026</h3>
           <p data-lang="en">Estimate 2026 self-employment tax, federal and California income tax, and quarterly 1040-ES payments in your browser — including California&#39;s 30% / 40% / 0% / 30% split (June 40%, September 0%) and the California LLC $800 reminder. Optional W-2 (Box 3), federal withholding and child/dependent credits can be included; California withholding is not. No upload; not tax advice.</p>
@@ -294,13 +311,13 @@
         </a>
         <div class="card">
           <span class="tag">Free · EN / KO</span>
-          <h3><a href="https://odongho132.github.io/ca-apostille-precheck/">Document Desk — California Apostille Precheck</a></h3>
+          <h3><a href="https://odongho132.github.io/ca-apostille-precheck/?utm_source=root_site&amp;utm_medium=tool_card&amp;utm_campaign=apostille">Document Desk — California Apostille Precheck</a></h3>
           <p data-lang="en">Pre-check whether a California document headed for Korea fits the mail-in apostille route — document form, issuing route and receiving requirements — before you mail any original. Pre-check only: quotes, payment and original-document intake are not open yet. A private service, not a government agency; no outcome is guaranteed.</p>
           <p data-lang="ko">한국 제출용 캘리포니아 서류가 우편 아포스티유 경로에 맞는지 원본을 보내기 전에 확인하는 무료 사전검토입니다 — 발급 경로, 문서 형태, 제출처 요건. 사전검토만 제공하며 견적·결제·원본 접수는 아직 열려 있지 않습니다. 민간 서비스이며 정부 기관이 아니고 결과를 보장하지 않습니다.</p>
-          <span class="url"><a href="https://odongho132.github.io/ca-apostille-precheck/">odongho132.github.io/ca-apostille-precheck/</a></span>
+          <span class="url"><a href="https://odongho132.github.io/ca-apostille-precheck/?utm_source=root_site&amp;utm_medium=tool_card&amp;utm_campaign=apostille">odongho132.github.io/ca-apostille-precheck/</a></span>
           <div class="links">
-            <a href="https://odongho132.github.io/ca-apostille-precheck/" lang="ko" hreflang="ko">한국어 페이지</a>
-            <a href="https://odongho132.github.io/ca-apostille-precheck/en.html" lang="en" hreflang="en">English page</a>
+            <a href="https://odongho132.github.io/ca-apostille-precheck/?utm_source=root_site&amp;utm_medium=tool_card&amp;utm_campaign=apostille" lang="ko" hreflang="ko">한국어 페이지</a>
+            <a href="https://odongho132.github.io/ca-apostille-precheck/en.html?utm_source=root_site&amp;utm_medium=tool_card&amp;utm_campaign=apostille" lang="en" hreflang="en">English page</a>
           </div>
         </div>
       </div>
@@ -309,14 +326,14 @@
     <section aria-labelledby="guides-h">
       <h2 id="guides-h"><span data-lang="en">Guides</span><span data-lang="ko">가이드</span></h2>
       <div class="grid">
-        <a class="card" href="https://odongho132.github.io/aeo-checker/guide-en.html">
+        <a class="card" href="https://odongho132.github.io/aeo-checker/guide-en.html?utm_source=root_site&amp;utm_medium=guide_card">
           <span class="tag">Guide · English</span>
           <h3>English AEO Guide</h3>
           <p data-lang="en">What small and bilingual businesses should fix first: robots.txt crawler access, JSON-LD, answer-first structure with hreflang and NAP, and the optional llms.txt step.</p>
           <p data-lang="ko">영문 가이드: robots.txt AI 크롤러 접근, JSON-LD, hreflang·NAP을 갖춘 답변 우선 구조, 선택 사항인 llms.txt까지 실무 순서를 다룹니다.</p>
           <span class="url">odongho132.github.io/aeo-checker/guide-en.html</span>
         </a>
-        <a class="card" href="https://odongho132.github.io/aeo-checker/guide-ko.html">
+        <a class="card" href="https://odongho132.github.io/aeo-checker/guide-ko.html?utm_source=root_site&amp;utm_medium=guide_card">
           <span class="tag">가이드 · 한국어</span>
           <h3>AEO 한국어 가이드</h3>
           <p data-lang="en">The Korean-language guide for Korean and Korean-American businesses: OAI-SearchBot, Claude-SearchBot, PerplexityBot, Bingbot and Googlebot access plus Yeti, KakaoBot and Daumoa, JSON-LD, answer-first structure and hreflang.</p>
@@ -327,14 +344,14 @@
     </section>
 
     <section aria-labelledby="checklist-h">
-      <h2 id="checklist-h"><span data-lang="en">Free checklist</span><span data-lang="ko">무료 체크리스트</span></h2>
+      <h2 id="checklist-h"><span data-lang="en">What is in the free AEO checklist?</span><span data-lang="ko">무료 AEO 체크리스트에는 무엇이 있나요?</span></h2>
       <div class="grid">
         <div class="card">
           <span class="tag">Free · Instant HTML · No signup</span>
           <h3><a href="https://odongho132.github.io/aeo-checker/lead-magnet/AEO-Free-Checklist-EN-KO.html?utm_source=root_site&amp;utm_medium=home_direct" target="_blank" rel="noopener noreferrer">AEO Readiness Checklist (EN/KO)</a></h3>
           <p data-lang="en">AI search readiness checklist — 15 items covering AI crawler access, JSON-LD schema and answer-first content. Opens instantly in your browser — no signup, no checkout. No ranking or citation promises.</p>
           <p data-lang="ko">AI 검색 대비 체크리스트 — AI 크롤러 접근, JSON-LD 스키마, 답변 우선 콘텐츠 15항목. 가입·결제 없이 브라우저에서 바로 열립니다. 노출·인용 보장 없음.</p>
-          <span class="url"><a href="https://odongho132.github.io/aeo-checker/lead-magnet/AEO-Free-Checklist-EN-KO.html">https://odongho132.github.io/aeo-checker/lead-magnet/AEO-Free-Checklist-EN-KO.html</a></span>
+          <span class="url"><a href="https://odongho132.github.io/aeo-checker/lead-magnet/AEO-Free-Checklist-EN-KO.html?utm_source=root_site&amp;utm_medium=checklist_url">https://odongho132.github.io/aeo-checker/lead-magnet/AEO-Free-Checklist-EN-KO.html</a></span>
           <div class="links">
             <a href="https://odongho132.github.io/aeo-checker/lead-magnet/AEO-Free-Checklist-EN-KO.html?utm_source=root_site&amp;utm_medium=home_direct" target="_blank" rel="noopener noreferrer">Open the checklist now (HTML — no signup)</a>
             <a href="https://odongho.gumroad.com/l/aeo-checklist?utm_source=root_site&amp;utm_medium=home" target="_blank" rel="noopener noreferrer">Get free checklist (Gumroad — $0)</a>
@@ -344,19 +361,21 @@
     </section>
 
     <section aria-labelledby="packs-h">
-      <h2 id="packs-h"><span data-lang="en">Paid packs &amp; store</span><span data-lang="ko">유료 팩·스토어</span></h2>
+      <h2 id="packs-h"><span data-lang="en">How much does the AEO Fix Pack cost?</span><span data-lang="ko">AEO 수정팩은 얼마인가요?</span></h2>
+      <p class="section-answer" data-lang="en">The AEO Fix Pack is a one-time $29 (not a subscription). TipShift Pro is a one-time $9.99, and the 2026 Freelancer Tax Set-Aside Pack is $29 at launch ($39 regular). Each is a single payment — nothing renews.</p>
+      <p class="section-answer" data-lang="ko">AEO 수정팩은 1회 결제 $29입니다(구독 아님). TipShift Pro는 1회 결제 $9.99, 2026 프리랜서 세금 적립 팩은 런칭가 $29(정가 $39)입니다. 모두 1회 결제이며 자동 갱신은 없습니다.</p>
       <div class="grid">
         <div class="card price">
           <span class="tag">$29 · Gumroad / Payhip</span>
           <h3><a href="https://odongho.gumroad.com/l/aeo-fix-pack?utm_source=root_site&amp;utm_medium=home_card" target="_blank" rel="noopener noreferrer">AEO Fix Pack</a></h3>
           <p data-lang="en">Bilingual llms.txt and JSON-LD templates, an intake guide, and a human AI-search audit with custom files delivered within 48 hours of your intake reply. One-time $29 — not a subscription. 7-day money-back guarantee before custom work starts.</p>
           <p data-lang="ko">영·한 llms.txt·JSON-LD 템플릿과 인테이크 안내서, 그리고 인테이크 회신 후 48시간 안에 맞춤 파일을 보내드리는 사람 감사. 1회 결제 $29 — 구독 아님. 맞춤 작업 착수 전 7일 머니백 개런티.</p>
-          <p data-lang="en">See a full sample report before you buy: <a href="https://odongho132.github.io/aeo-checker/sample-report-en.html">EN</a> · <a href="https://odongho132.github.io/aeo-checker/sample-report-ko.html">KO</a> (29/100 demo clinic; no ranking or citation guaranteed.)</p>
-          <p data-lang="ko">구매 전 샘플 리포트 전체 보기: <a href="https://odongho132.github.io/aeo-checker/sample-report-en.html">EN</a> · <a href="https://odongho132.github.io/aeo-checker/sample-report-ko.html">KO</a> (29/100 데모 클리닉, 순위·인용 보장 없음).</p>
-          <span class="url"><a href="https://odongho.gumroad.com/l/aeo-fix-pack?utm_source=root_site&amp;utm_medium=home_card">odongho.gumroad.com/l/aeo-fix-pack</a> · <a href="https://payhip.com/b/ketGv">payhip.com/b/ketGv</a></span>
+          <p data-lang="en">See a full sample report before you buy: <a href="https://odongho132.github.io/aeo-checker/sample-report-en.html?utm_source=root_site&amp;utm_medium=sample_link">EN</a> · <a href="https://odongho132.github.io/aeo-checker/sample-report-ko.html?utm_source=root_site&amp;utm_medium=sample_link">KO</a> (29/100 demo clinic; no ranking or citation guaranteed.)</p>
+          <p data-lang="ko">구매 전 샘플 리포트 전체 보기: <a href="https://odongho132.github.io/aeo-checker/sample-report-en.html?utm_source=root_site&amp;utm_medium=sample_link">EN</a> · <a href="https://odongho132.github.io/aeo-checker/sample-report-ko.html?utm_source=root_site&amp;utm_medium=sample_link">KO</a> (29/100 데모 클리닉, 순위·인용 보장 없음).</p>
+          <span class="url"><a href="https://odongho.gumroad.com/l/aeo-fix-pack?utm_source=root_site&amp;utm_medium=home_card">odongho.gumroad.com/l/aeo-fix-pack</a> · <a href="https://payhip.com/b/ketGv?utm_source=root_site&amp;utm_medium=home_card">payhip.com/b/ketGv</a></span>
           <div class="links">
             <a href="https://odongho.gumroad.com/l/aeo-fix-pack?utm_source=root_site&amp;utm_medium=home_card">Gumroad — $29</a>
-            <a href="https://payhip.com/b/ketGv">Payhip — $29</a>
+            <a href="https://payhip.com/b/ketGv?utm_source=root_site&amp;utm_medium=home_card">Payhip — $29</a>
           </div>
         </div>
         <div class="card price">
@@ -366,10 +385,10 @@
           <p data-lang="ko">1회 결제 $9.99 — 구독·계정 없음. 팁아웃·팀 풀·실질 시급을 계산하는 오프라인 앱과 Google Sheets 팀 공유 시트. 팁을 받는 근로자를 위한 도구. 30일 머니백 개런티.</p>
           <p data-lang="en">Cash vs card daily log with period totals and CSV — ready for the monthly tip report and the 2025-2028 qualified-tips deduction records (up to $25,000; limits apply; not tax advice).</p>
           <p data-lang="ko">현금·카드 일일 기록과 기간 합계·CSV로 월 팁 보고와 2025~2028 팁 공제 기록 준비까지(최대 $25,000, 조건 있음, 세무 조언 아님).</p>
-          <span class="url"><a href="https://odongho.gumroad.com/l/tipshift-pro?utm_source=root_site&amp;utm_medium=home_card">odongho.gumroad.com/l/tipshift-pro</a> · <a href="https://payhip.com/b/snFaA">payhip.com/b/snFaA</a></span>
+          <span class="url"><a href="https://odongho.gumroad.com/l/tipshift-pro?utm_source=root_site&amp;utm_medium=home_card">odongho.gumroad.com/l/tipshift-pro</a> · <a href="https://payhip.com/b/snFaA?utm_source=root_site&amp;utm_medium=home_card">payhip.com/b/snFaA</a></span>
           <div class="links">
             <a href="https://odongho.gumroad.com/l/tipshift-pro?utm_source=root_site&amp;utm_medium=home_card">Gumroad — $9.99</a>
-            <a href="https://payhip.com/b/snFaA">Payhip — $9.99</a>
+            <a href="https://payhip.com/b/snFaA?utm_source=root_site&amp;utm_medium=home_card">Payhip — $9.99</a>
           </div>
         </div>
         <div class="card price">
@@ -377,20 +396,20 @@
           <h3><a href="https://odongho.gumroad.com/l/tax-set-aside-pack?utm_source=root_site&amp;utm_medium=home_card" target="_blank" rel="noopener noreferrer">2026 Freelancer Tax Set-Aside Pack — Federal + California (EN/KO)</a></h3>
           <p data-lang="en">One-time $29 launch price (list $39) — no subscription, no account. Instant download. Offline 1099 calculator, a 13-tab Excel/Google Sheets workbook (income and expense logs, mileage, contractor payments, quarterly set-aside estimate), W-9 / W-8BEN document checklist, quarterly payment calendar with worked examples, invoice template and California pre-LLC checklist — 14 files in one ZIP, English and Korean. Standard deduction only; credits shown for reference, not subtracted. 14-day money-back guarantee. Not tax advice.</p>
           <p data-lang="ko">1회 결제 $29 런칭가(정가 $39) — 구독·계정 없음. 즉시 다운로드. 오프라인 1099 계산기, 13탭 Excel/Google Sheets 워크북(수입·경비 로그, 마일리지, 계약자 지급, 분기 적립 추정), W-9 / W-8BEN 서류 체크리스트, 계산 예시가 포함된 분기 납부 달력, 인보이스 템플릿, 캘리포니아 LLC 설립 전 체크리스트 — 한 ZIP에 14개 파일, 영어·한국어. 표준공제만 반영하고 크레딧은 참고액으로만 표시합니다. 14일 머니백 개런티. 세무 조언이 아닙니다.</p>
-          <span class="url"><a href="https://odongho.gumroad.com/l/tax-set-aside-pack?utm_source=root_site&amp;utm_medium=home_card">https://odongho.gumroad.com/l/tax-set-aside-pack</a> · <a href="https://payhip.com/b/ycCfN">https://payhip.com/b/ycCfN</a></span>
+          <span class="url"><a href="https://odongho.gumroad.com/l/tax-set-aside-pack?utm_source=root_site&amp;utm_medium=home_card">https://odongho.gumroad.com/l/tax-set-aside-pack</a> · <a href="https://payhip.com/b/ycCfN?utm_source=root_site&amp;utm_medium=home_card">https://payhip.com/b/ycCfN</a></span>
           <div class="links">
             <a href="https://odongho.gumroad.com/l/tax-set-aside-pack?utm_source=root_site&amp;utm_medium=home_card">Gumroad — $29</a>
-            <a href="https://payhip.com/b/ycCfN">Payhip — $29</a>
+            <a href="https://payhip.com/b/ycCfN?utm_source=root_site&amp;utm_medium=home_card">Payhip — $29</a>
           </div>
         </div>
-        <a class="card price" href="https://payhip.com/odongho">
+        <a class="card price" href="https://payhip.com/odongho?utm_source=root_site&amp;utm_medium=store_card">
           <span class="tag">Store · Payhip</span>
           <h3>Dongho Digital on Payhip</h3>
           <p data-lang="en">The official Dongho Digital store on Payhip — AEO Fix Pack, TipShift Pro and the 2026 Freelancer Tax Set-Aside Pack.</p>
           <p data-lang="ko">AEO Fix Pack, TipShift Pro, 2026 프리랜서 세무 팩을 판매하는 Dongho Digital 공식 Payhip 스토어.</p>
           <span class="url">payhip.com/odongho</span>
         </a>
-        <a class="card price" href="https://odongho.gumroad.com">
+        <a class="card price" href="https://odongho.gumroad.com?utm_source=root_site&amp;utm_medium=store_card">
           <span class="tag">Store · Gumroad</span>
           <h3>Dongho Digital on Gumroad</h3>
           <p data-lang="en">The official Dongho Digital store on Gumroad — AEO Fix Pack, TipShift Pro and the 2026 Freelancer Tax Set-Aside Pack.</p>
@@ -408,16 +427,16 @@
     </section>
 
     <section class="ko-section" id="ko-guide" aria-labelledby="ko-guide-h" lang="ko">
-      <h2 id="ko-guide-h">한국어 웹사이트를 위한 무료 AEO 진단</h2>
+      <h2 id="ko-guide-h">한국어 웹사이트는 AI 검색에 어떻게 대비해야 하나요?</h2>
       <p>ChatGPT·Perplexity 같은 AI 검색과 네이버·카카오가 내 웹사이트를 읽고 인용할 준비가 됐는지, 가입 없이 23개 항목으로 점검합니다. robots.txt의 AI 크롤러 허용(OAI-SearchBot·Claude-SearchBot·PerplexityBot·Naver Yeti·KakaoBot 포함), llms.txt, 구조화 데이터(JSON-LD), 답변 우선 구조를 0~100점으로 채점하고, 고칠 순서를 알려줍니다. 입력한 내용은 브라우저 밖으로 나가지 않습니다.</p>
       <p><a href="https://odongho132.github.io/aeo-checker/?utm_source=root&amp;utm_medium=ko_section&amp;utm_campaign=root_ko_aeo">무료 AEO 진단기에서 바로 점검하기(23개 항목, 가입 없음) →</a></p>
       <p class="qa"><strong>Q. AEO 진단이 SEO와 뭐가 다른가요?</strong><br />A. SEO가 검색 결과 순위를 다룬다면, AEO는 AI가 페이지를 크롤링하고 파싱해서 답변에 인용할 수 있는 신호를 점검합니다. 둘은 대체재가 아니라 같이 봐야 합니다. 이 도구는 노출이나 인용을 보장하지 않습니다.</p>
       <p class="qa"><strong>Q. 한국어 사이트도 점검되나요?</strong><br />A. 네. 네이버 Yeti·KakaoBot·Daumoa 크롤러 허용 여부와 lang·hreflang·inLanguage 같은 언어 신호를 함께 보고, 리포트는 한국어로도 받을 수 있습니다.</p>
-      <p class="qa"><strong>Q. 비용이 드나요?</strong><br />A. 진단은 무료이고 가입이 필요 없습니다. 수정 파일까지 필요하면 $29 AEO Fix Pack이 있습니다 — 1회 결제이며 구독이 아닙니다. 맞춤 작업 착수 전 7일 머니백 개런티가 적용됩니다. 구매: <a href="https://odongho.gumroad.com/l/aeo-fix-pack">Gumroad</a> · <a href="https://payhip.com/b/ketGv">Payhip</a></p>
+      <p class="qa"><strong>Q. 비용이 드나요?</strong><br />A. 진단은 무료이고 가입이 필요 없습니다. 수정 파일까지 필요하면 $29 AEO Fix Pack이 있습니다 — 1회 결제이며 구독이 아닙니다. 맞춤 작업 착수 전 7일 머니백 개런티가 적용됩니다. 구매: <a href="https://odongho.gumroad.com/l/aeo-fix-pack?utm_source=root_site&amp;utm_medium=ko_section&amp;utm_campaign=aeo_fix_pack">Gumroad</a> · <a href="https://payhip.com/b/ketGv?utm_source=root_site&amp;utm_medium=ko_section&amp;utm_campaign=aeo_fix_pack">Payhip</a></p>
       <div class="ko-links">
-        <a href="https://odongho132.github.io/aeo-checker/guide-ko.html">한국어 가이드: 무료 AEO 진단으로 시작하는 AI 검색 대비 →</a>
-        <a href="https://odongho132.github.io/aeo-checker/lead-magnet/AEO-Free-Checklist-EN-KO.html">무료 15항목 체크리스트 →</a>
-        <a href="https://odongho132.github.io/aeo-checker/guide-en.html">English guide →</a>
+        <a href="https://odongho132.github.io/aeo-checker/guide-ko.html?utm_source=root_site&amp;utm_medium=ko_section">한국어 가이드: 무료 AEO 진단으로 시작하는 AI 검색 대비 →</a>
+        <a href="https://odongho132.github.io/aeo-checker/lead-magnet/AEO-Free-Checklist-EN-KO.html?utm_source=root_site&amp;utm_medium=ko_section">무료 15항목 체크리스트 →</a>
+        <a href="https://odongho132.github.io/aeo-checker/guide-en.html?utm_source=root_site&amp;utm_medium=ko_section">English guide →</a>
       </div>
     </section>
   </main>
